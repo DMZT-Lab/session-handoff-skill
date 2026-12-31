@@ -1,0 +1,4 @@
+interface:
+  display_name: "长期智能体会话接续与换代"
+  short_description: "压缩可验证的项目状态，核对新旧会话交接并阻止重复写入与重复提交"
+  default_prompt: "请使用 $session-handoff。制作最小接续包，并用一次只读交接演练找出缺口。"
